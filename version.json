@@ -1,16 +1,16 @@
 {
-  "version": "61.0",
-  "otaCode": 150,
+  "version": "61.1",
+  "otaCode": 151,
   "apkCode": 144,
   "minApkCode": 144,
-  "otaUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v61.0/ridge.html.gz",
-  "otaSha256": "9f055c3bf3929e1d10d0fedecf81890cd3743e5ecfcf3ea46e454a0c89193faf",
-  "otaSize": 2325385,
+  "otaUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v61.1/ridge.html.gz",
+  "otaSha256": "6175e51f1f654a1d48e5835a67f1c6934abd2033cbd68a684964435805369b0b",
+  "otaSize": 2325182,
   "apkUrl": "",
   "apkSha256": "",
   "apkSize": 0,
-  "notesEn": "Moved real-time 🌙/☀ clock chip to top-right under minimap (grouped with FPS/Mud/Sink)",
-  "notesTh": "ย้ายป้ายเวลา 🌙/☀ ไปขวาบนใต้มินิแมป (กลุ่ม FPS/Mud/Sink) สไตล์เหล็กเข้มขอบทอง",
-  "notesLo": "ຍ້າຍປ້າຍເວລາ 🌙/☀ ໄປຂວາເທິງໃຕ້ແຜນທີ່ (ກຸ່ມ FPS/Mud/Sink)",
-  "publishedAt": "2026-12-26T10:36:20.197Z"
+  "notesEn": "Fix unstyled loading screen flash (moved #boot CSS into <head> for instant first-paint)",
+  "notesTh": "แก้หน้า Loading พังตอนเริ่มโหลด (ย้าย CSS #boot ขึ้น <head> แสดงสวยทันทีตั้งแต่วินาทีแรก)",
+  "notesLo": "ແກ້ໜ້າ Loading ພັງຕອນເລີ່ມໂຫຼດ (ຍ້າຍ CSS #boot ຂຶ້ນ <head> ສະແດງສວຍທັນທີ)",
+  "publishedAt": "2026-12-26T10:42:02.569Z"
 }
