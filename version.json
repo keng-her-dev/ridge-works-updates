@@ -1,16 +1,16 @@
 {
-  "version": "60.2",
-  "otaCode": 142,
+  "version": "60.3",
+  "otaCode": 143,
   "apkCode": 141,
   "minApkCode": 141,
-  "otaUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v60.2/ridge.html.gz",
-  "otaSha256": "00b8ea61ce035f3cfced5a30367673759686abf1663c2c4eb7afbda70b5774d5",
-  "otaSize": 2318461,
+  "otaUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v60.3/ridge.html.gz",
+  "otaSha256": "192d2a6fdfb1f2ed51d73332eefa5c00a15cc76f3d8f63a116d3a2fe9a76bdf2",
+  "otaSize": 2318457,
   "apkUrl": "",
   "apkSha256": "",
   "apkSize": 0,
-  "notesEn": "Auto Day/Night cycle (30m/day), moving sun & shadows, smooth dawn/sunset lighting, auto headlights & Co-op sync",
-  "notesTh": "เพิ่มโหมดอัตโนมัติกลางวัน–กลางคืน (30 นาที/วัน) ดวงอาทิตย์/เงาหมุนตามเวลา ไล่เฉดเช้ามืด–เย็น เปิดไฟรถอัตโนมัติ และซิงค์ Co-op",
-  "notesLo": "ເພີ່ມໂໝດອັດຕະໂນມັດກາງເວັນ–ກາງຄືນ (30 ນາທີ/ມື້) ດວງຕາເວັນ/ເງົາໝຸນຕາມເວລາ ໄຟລົດອັດຕະໂນມັດ ແລະ ຊິງຄ໌ Co-op",
-  "publishedAt": "2026-12-26T06:06:53.781Z"
+  "notesEn": "Hotfix: fix PI is not defined error in Auto Day/Night sun arc",
+  "notesTh": "แก้บั๊กด่วน: PI is not defined ในโหมด Auto กลางวัน–กลางคืน",
+  "notesLo": "ແກ້ບັກດ່ວນ: PI is not defined ໃນໂໝດ Auto ກາງເວັນ–ກາງຄືນ",
+  "publishedAt": "2026-12-26T06:09:40.682Z"
 }
