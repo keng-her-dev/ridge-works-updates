@@ -1,16 +1,16 @@
 {
-  "version": "60.8",
-  "otaCode": 148,
+  "version": "60.9",
+  "otaCode": 149,
   "apkCode": 144,
   "minApkCode": 144,
-  "otaUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v60.8/ridge.html.gz",
-  "otaSha256": "b6e94044c90ff773322efa22acdb948aa12c18eaa1b5938f1132cd4f2e5a3c58",
-  "otaSize": 2325293,
+  "otaUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v60.9/ridge.html.gz",
+  "otaSha256": "8e190dc3f4eeb595ef9c27c80f59a5a87dc5a15cdf47ff43b83fc0bee9b113ec",
+  "otaSize": 2325425,
   "apkUrl": "",
   "apkSha256": "",
   "apkSize": 0,
-  "notesEn": "Realistic Day/Night sky (sun, moon, 320 twinkling stars, smooth headlight fade), 🌙/☀ Auto pill & faint live countdown HUD",
-  "notesTh": "ยกระดับกลางวัน–กลางคืนสมจริง (ดวงอาทิตย์/จันทร์/ดาว 320 ดวง ไฟรถค่อยๆ สว่าง) ปุ่ม 🌙/☀ และเวลานับถอยหลังจางๆ Real Time",
-  "notesLo": "ກາງເວັນ–ກາງຄືນສົມຈິງ (ດວງຕາເວັນ/ດວງຈັນ/ດາວ 320 ດວງ, ໄຟລົດຄ່ອຍໆສະຫວ່າງ), ປຸ່ມ 🌙/☀ ແລະ ເວລານັບຖອຍຫຼັງ Real Time",
-  "publishedAt": "2026-12-26T09:31:48.983Z"
+  "notesEn": "Real-world clock Auto Day/Night (device local time + live countdown to 06:00/18:30) & zero-FPS optimization",
+  "notesTh": "โหมด Auto ตามเวลาโลกจริง + นับถอยหลังเรียลไทม์ (06:00/18:30), ป้าย 🌙/☀ จางๆ ซ่อนในเมนู/แชท และปรับไม่กิน FPS",
+  "notesLo": "ໂໝດ Auto ຕາມເວລາໂລກຈິງ + ນັບຖອຍຫຼັງ Real Time, ປ້າຍ 🌙/☀ ຈາງໆ ແລະ ປັບໃຫ້ແທບບໍ່ກິນ FPS",
+  "publishedAt": "2026-12-26T09:39:19.063Z"
 }
