@@ -1,15 +1,15 @@
 {
-  "version": "59.8",
-  "otaCode": 138,
+  "version": "59.9",
+  "otaCode": 139,
   "apkCode": 138,
   "minApkCode": 138,
-  "otaUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v59.8/ridge.html.gz",
-  "otaSha256": "17e4717668cf67c88fef4bad02e29e54ff45df5b89b868912b0f0bd91b8cd6f9",
-  "otaSize": 2307997,
-  "apkUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v59.8/RidgeWorks.apk",
-  "apkSha256": "1d87f99018258f1f20a590a9b6e6ca5bfbdfac6dc2326a95c196fd5a70887421",
-  "apkSize": 33328040,
-  "notesEn": "Added Hybrid Real-Time Updater (fast ~2 MB OTA in-game reload + in-app APK install with SHA-256 verification) connected to GitHub Releases.",
-  "notesTh": "เพิ่มระบบอัปเดตแบบผสม (OTA ~2 MB รีโหลดในเกม + โหลดติดตั้ง APK ในแอป พร้อมตรวจ SHA-256) เชื่อมต่อ GitHub Releases เรียบร้อย",
-  "publishedAt": "2026-12-26T00:50:03.470Z"
+  "otaUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v59.9/ridge.html.gz",
+  "otaSha256": "aba8a94554ec2369cbd4fb32ac45a0cfd8ffe9bcf8c4355da2344d3613781b5a",
+  "otaSize": 2307995,
+  "apkUrl": "",
+  "apkSha256": "",
+  "apkSize": 0,
+  "notesEn": "Live OTA test! Updated directly inside the game (~2.2 MB) with zero APK reinstall and zero App Market!",
+  "notesTh": "ทดสอบอัปเดตสดแบบ OTA! อัปเดตในตัวเกมทันที (~2.2 MB) ไม่ต้องโหลด APK ใหม่ ไม่ต้องผ่าน App Market!",
+  "publishedAt": "2026-12-26T00:57:08.357Z"
 }
