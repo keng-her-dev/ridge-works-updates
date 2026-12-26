@@ -1,0 +1,15 @@
+{
+  "version": "59.8",
+  "otaCode": 138,
+  "apkCode": 138,
+  "minApkCode": 138,
+  "otaUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v59.8/ridge.html.gz",
+  "otaSha256": "17e4717668cf67c88fef4bad02e29e54ff45df5b89b868912b0f0bd91b8cd6f9",
+  "otaSize": 2307997,
+  "apkUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v59.8/RidgeWorks.apk",
+  "apkSha256": "1d87f99018258f1f20a590a9b6e6ca5bfbdfac6dc2326a95c196fd5a70887421",
+  "apkSize": 33328040,
+  "notesEn": "Added Hybrid Real-Time Updater (fast ~2 MB OTA in-game reload + in-app APK install with SHA-256 verification) connected to GitHub Releases.",
+  "notesTh": "เพิ่มระบบอัปเดตแบบผสม (OTA ~2 MB รีโหลดในเกม + โหลดติดตั้ง APK ในแอป พร้อมตรวจ SHA-256) เชื่อมต่อ GitHub Releases เรียบร้อย",
+  "publishedAt": "2026-12-26T00:50:03.470Z"
+}
