@@ -1,16 +1,16 @@
 {
-  "version": "61.1",
-  "otaCode": 151,
+  "version": "61.2",
+  "otaCode": 152,
   "apkCode": 144,
   "minApkCode": 144,
-  "otaUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v61.1/ridge.html.gz",
-  "otaSha256": "6175e51f1f654a1d48e5835a67f1c6934abd2033cbd68a684964435805369b0b",
-  "otaSize": 2325182,
+  "otaUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v61.2/ridge.html.gz",
+  "otaSha256": "a467e333eb4af95f9a717ba34cae4934abf57c5dd25f65cc6122271d8311a82c",
+  "otaSize": 2332095,
   "apkUrl": "",
   "apkSha256": "",
   "apkSize": 0,
-  "notesEn": "Fix unstyled loading screen flash (moved #boot CSS into <head> for instant first-paint)",
-  "notesTh": "แก้หน้า Loading พังตอนเริ่มโหลด (ย้าย CSS #boot ขึ้น <head> แสดงสวยทันทีตั้งแต่วินาทีแรก)",
-  "notesLo": "ແກ້ໜ້າ Loading ພັງຕອນເລີ່ມໂຫຼດ (ຍ້າຍ CSS #boot ຂຶ້ນ <head> ສະແດງສວຍທັນທີ)",
-  "publishedAt": "2026-12-26T10:42:02.569Z"
+  "notesEn": "Pro Gamepad engine + Excavator 14-feature remapper (ISO/SAE/Custom, deadzone, hide badge) & dual-rumble vibration",
+  "notesTh": "อัปเกรดระบบจอยเกม + ตั้งค่าปุ่มตามรุ่นรถ (Excavator 14 ฟีเจอร์, ISO/SAE/Custom, ซ่อนป้ายจอยล่าง) และระบบสั่น (Rumble)",
+  "notesLo": "ອັບເກຣດລະບົບຈອຍເກມ + ຕັ້ງຄ່າປຸ່ມ Excavator 14 ຟີເຈີ (ISO/SAE, ເຊື່ອງປ້າຍລຸ່ມ) ແລະ ລະບົບສັ່ນ (Rumble)",
+  "publishedAt": "2026-12-26T10:49:16.094Z"
 }
