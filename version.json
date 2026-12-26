@@ -1,15 +1,16 @@
 {
-  "version": "59.9",
-  "otaCode": 139,
+  "version": "60.0",
+  "otaCode": 140,
   "apkCode": 138,
   "minApkCode": 138,
-  "otaUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v59.9/ridge.html.gz",
-  "otaSha256": "aba8a94554ec2369cbd4fb32ac45a0cfd8ffe9bcf8c4355da2344d3613781b5a",
-  "otaSize": 2307995,
+  "otaUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v60.0/ridge.html.gz",
+  "otaSha256": "6ca681774e5ff0aabb94e8a28b300ae14b469c909157cb4ea2cfcd1d3fe45865",
+  "otaSize": 2315835,
   "apkUrl": "",
   "apkSha256": "",
   "apkSize": 0,
-  "notesEn": "Live OTA test! Updated directly inside the game (~2.2 MB) with zero APK reinstall and zero App Market!",
-  "notesTh": "ทดสอบอัปเดตสดแบบ OTA! อัปเดตในตัวเกมทันที (~2.2 MB) ไม่ต้องโหลด APK ใหม่ ไม่ต้องผ่าน App Market!",
-  "publishedAt": "2026-12-26T00:57:08.357Z"
+  "notesEn": "Lao language support + 3-language picker (EN/TH/LO) & i18n fixes",
+  "notesTh": "เพิ่มภาษาลาว + ตัวเลือก 3 ภาษา (EN/TH/LO) และแก้บั๊กสลับภาษา",
+  "notesLo": "ເພີ່ມພາສາລາວ + ຕົວເລືອກ 3 ພາສາ (EN/TH/LO) ແລະ ແກ້ໄຂບັກສະຫຼັບພາສາ",
+  "publishedAt": "2026-12-26T03:08:24.067Z"
 }
