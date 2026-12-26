@@ -1,16 +1,16 @@
 {
-  "version": "61.6",
-  "otaCode": 156,
+  "version": "61.7",
+  "otaCode": 157,
   "apkCode": 156,
   "minApkCode": 156,
-  "otaUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v61.6/ridge.html.gz",
-  "otaSha256": "2a8c4b3e3d107b16cfa66a3213ebd3180a44996e1dea5e0fead30f3b0e479191",
-  "otaSize": 2339214,
-  "apkUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v61.6/RidgeWorks.apk",
-  "apkSha256": "2ebd35493c420a10c915c94d73891f13bd31884702e42e1ccd0d66d99a2caafc",
-  "apkSize": 33353267,
-  "notesEn": "Waveform bass digging rumble, Phone Bass Fallback for BT HID gamepads (1949:0402), full motor diagnostics & fixed modal tabs",
-  "notesTh": "ระบบสั่นเบส waveform เวลาขุดดิน + สั่นเบสที่เครื่องแทนสำหรับจอย BT HID (1949:0402) + ตรวจมอเตอร์ทุก node + แก้แท็บจอยตัดขอบ",
-  "notesLo": "ລະບົບສັ່ນເບສ waveform ເວລາຂຸດດິນ + ສັ່ນເບສທີ່ເຄື່ອງແທນສຳລັບຈອຍ BT HID (1949:0402) + ກວດມໍເຕີທຸກ node + ແກ້ແຖບຈອຍ",
-  "publishedAt": "2026-12-26T11:20:26.699Z"
+  "otaUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v61.7/ridge.html.gz",
+  "otaSha256": "7f540085a40d3c86d7d22481cee70341f4dff5ad1a2fbf00005b02371aebecec",
+  "otaSize": 2339744,
+  "apkUrl": "",
+  "apkSha256": "",
+  "apkSize": 0,
+  "notesEn": "Fix Excavator slope rollover/cab sinking (9-pt gradient + exact pivot lift) & make Controller Setup smoothly scrollable",
+  "notesTh": "แก้รถขุดพลิกจมดินบนเนิน (คำนวณ 9 จุด + ยกตัวรถตามความกว้างจริง) และแก้หน้าตั้งค่าจอยให้เลื่อนดูครบ 14 ปุ่มได้ลื่น",
+  "notesLo": "ແກ້ລົດຂຸດປີ້ນຈົມດິນເທິງເນີນ ແລະ ແກ້ໜ້າຕັ້ງຄ່າຈອຍໃຫ້ເລື່ອນເບິ່ງຄົບ 14 ປຸ່ມໄດ້ລື່ນ",
+  "publishedAt": "2026-12-26T11:26:27.512Z"
 }
