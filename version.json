@@ -1,16 +1,16 @@
 {
-  "version": "60.4",
-  "otaCode": 144,
+  "version": "60.5",
+  "otaCode": 145,
   "apkCode": 144,
   "minApkCode": 144,
-  "otaUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v60.4/ridge.html.gz",
-  "otaSha256": "994eaee7b2a808d732acae4ba2067fed538f1fb180aa4d8c00c3daa42fc4e588",
-  "otaSize": 2319196,
-  "apkUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v60.4/RidgeWorks.apk",
-  "apkSha256": "cd85564ff5b7201e28686cd92f455d6881170eda1dfb93437048492e2b77d457",
-  "apkSize": 33340330,
-  "notesEn": "Safe-Boot A/B OTA auto-rollback + Math.PI fix for Auto Day/Night",
-  "notesTh": "ระบบ Safe-Boot ยกเลิกอัปเดตและย้อนกลับเวอร์ชันเดิมอัตโนมัติเมื่อพบ error + แก้ Math.PI โหมด Auto กลางวัน–กลางคืน",
-  "notesLo": "ລະບົບ Safe-Boot ຍົກເລີກອັບເດດ ແລະ ຍ້ອນກັບເວີຊັນເກົ່າອັດຕະໂນມັດເມື່ອພົບ error + ແກ້ Math.PI ໂໝດ Auto ກາງເວັນ–ກາງຄືນ",
-  "publishedAt": "2026-12-26T06:16:04.708Z"
+  "otaUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v60.5/ridge.html.gz",
+  "otaSha256": "6416448e5b2ec083345c8f6dbb313881ef629b5f64885b1834cb0abb9dd1aef8",
+  "otaSize": 2341962,
+  "apkUrl": "",
+  "apkSha256": "",
+  "apkSize": 0,
+  "notesEn": "New golden-hour illustrated loading screen with Ridge Works emblem, live progress bar & instant EN/TH/LO support",
+  "notesTh": "ปรับโฉมหน้า Loading ใหม่สไตล์ไซต์ก่อสร้างตอนเย็น พร้อมโลโก้ Ridge Works หลอดโหลด 0-100% และรองรับ EN/TH/LO",
+  "notesLo": "ປັບໂສມໜ້າ Loading ໃໝ່ ພ້ອມໂລໂກ້ Ridge Works, ພາບພື້ນຫຼັງຕອນແລງ, ຫຼອດໂຫຼດ 0-100% ແລະ ຮອງຮັບ 3 ພາສາ (EN/TH/LO)",
+  "publishedAt": "2026-12-26T06:54:17.988Z"
 }
