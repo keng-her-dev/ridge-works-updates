@@ -1,16 +1,16 @@
 {
-  "version": "62.2",
-  "otaCode": 162,
+  "version": "62.3",
+  "otaCode": 163,
   "apkCode": 162,
   "minApkCode": 162,
-  "otaUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v62.2/ridge.html.gz",
-  "otaSha256": "353f26c807ec20318cdfe6de98afded18daa09b2a47eee3ca5a25f8534fdbbea",
-  "otaSize": 2351704,
-  "apkUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v62.2/RidgeWorks.apk",
-  "apkSha256": "b0aec5c38eeb4db4882728883266e98dc65aab2430c5acb36e02f6d7abf4b13a",
-  "apkSize": 33365552,
-  "notesEn": "Fix silent audio when using gamepad (wake AudioContext on gamepad input), direct vm.vibrate(cv) matching Raw: Parallel & live gameplay rumble counters",
-  "notesTh": "แก้เสียงเงียบเมื่อเล่นด้วยจอย (ปลุกเสียงทันทีที่กดจอย) + ปรับระบบสั่นให้ใช้คำสั่งเดียวกับ Raw: Parallel + ตัวนับเหตุการณ์สั่นจริง",
-  "notesLo": "ແກ້ສຽງງຽບເມື່ອຫຼິ້ນດ້ວຍຈອຍ + ປັບລະບົບສັ່ນໃຫ້ໃຊ້ຄຳສັ່ງດຽວກັບ Raw: Parallel + ຕົວນັບເຫດການສັ່ນຈິງ",
-  "publishedAt": "2026-12-26T13:58:25.336Z"
+  "otaUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v62.3/ridge.html.gz",
+  "otaSha256": "f5ed53fb8d2dcf697e93562643b7acf43c0b7f331995afd6f03169194551d615",
+  "otaSize": 2351993,
+  "apkUrl": "",
+  "apkSha256": "",
+  "apkSize": 0,
+  "notesEn": "Fix BT XInput rumble cancellation during gameplay (non-interrupting 420-460ms pulses via busyUntil so SZ-933A spins up fully!)",
+  "notesTh": "แก้จอยไม่สั่นตอนขุดดินจริง (รอคลื่นสั่น 420–460ms จบครบไม่ตัด STOP/START กลางคัน)",
+  "notesLo": "ແກ້ຈອຍບໍ່ສັ່ນຕອນຂຸດດິນຈິງ (ລໍຄື້ນສັ່ນ 420-460ms ຈົບຄົບບໍ່ຕັດກາງຄັນ)",
+  "publishedAt": "2026-12-26T14:05:02.298Z"
 }
