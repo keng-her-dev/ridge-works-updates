@@ -1,16 +1,16 @@
 {
-  "version": "60.1",
-  "otaCode": 141,
+  "version": "60.2",
+  "otaCode": 142,
   "apkCode": 141,
   "minApkCode": 141,
-  "otaUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v60.1/ridge.html.gz",
-  "otaSha256": "d4c56446a37c55832abdd69ac611cfff1c7f4926dd4962e6f64754be48808f0a",
-  "otaSize": 2316094,
-  "apkUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v60.1/RidgeWorks.apk",
-  "apkSha256": "e32301b60dca165de9d05effd340b37d61f9f8b97259defe32e8c4b88acdf2c8",
-  "apkSize": 33336233,
-  "notesEn": "Fix OTA cold-start loader, Main Menu language dropdown layout, Lao translations & v60.1 badge",
-  "notesTh": "แก้บั๊กโหลด OTA ตอนเปิดแอป จัดตำแหน่งเมนู 3 ภาษา เติมคำแปลลาว และอัปเดตป้าย v60.1",
-  "notesLo": "ແກ້ບັກໂຫຼດ OTA ຕອນເປີດແອັບ ຈັດຕຳແໜ່ງເມນູ 3 ພາສາ ເພີ່ມຄຳແປລາວ ແລະ ອັບເດດປ້າຍ v60.1",
-  "publishedAt": "2026-12-26T03:18:12.836Z"
+  "otaUrl": "https://github.com/keng-her-dev/ridge-works-updates/releases/download/v60.2/ridge.html.gz",
+  "otaSha256": "00b8ea61ce035f3cfced5a30367673759686abf1663c2c4eb7afbda70b5774d5",
+  "otaSize": 2318461,
+  "apkUrl": "",
+  "apkSha256": "",
+  "apkSize": 0,
+  "notesEn": "Auto Day/Night cycle (30m/day), moving sun & shadows, smooth dawn/sunset lighting, auto headlights & Co-op sync",
+  "notesTh": "เพิ่มโหมดอัตโนมัติกลางวัน–กลางคืน (30 นาที/วัน) ดวงอาทิตย์/เงาหมุนตามเวลา ไล่เฉดเช้ามืด–เย็น เปิดไฟรถอัตโนมัติ และซิงค์ Co-op",
+  "notesLo": "ເພີ່ມໂໝດອັດຕະໂນມັດກາງເວັນ–ກາງຄືນ (30 ນາທີ/ມື້) ດວງຕາເວັນ/ເງົາໝຸນຕາມເວລາ ໄຟລົດອັດຕະໂນມັດ ແລະ ຊິງຄ໌ Co-op",
+  "publishedAt": "2026-12-26T06:06:53.781Z"
 }
